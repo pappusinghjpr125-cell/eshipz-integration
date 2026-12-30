@@ -1,0 +1,73 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"h1\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003e\\u003cb\\u003eEshipz\\u003c/b\\u003e\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"n0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Eshipz Booking Problems\", \"col\": 3}}, {\"id\": \"n1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Eshipz Failed Deliveries\", \"col\": 3}}, {\"id\": \"n2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Eshipz In Transit\", \"col\": 3}}, {\"id\": \"n3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Eshipz Delivered\", \"col\": 3}}, {\"id\": \"s0\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"s1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Shipments\", \"col\": 3}}, {\"id\": \"s2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Shipment Report\", \"col\": 3}}, {\"id\": \"s3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Eshipz Settings\", \"col\": 3}}, {\"id\": \"s4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"API Log\", \"col\": 3}}]",
+ "creation": "2026-12-29 19:22:33.758823",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "truck",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Eshipz",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2026-12-29 19:22:33.758823",
+ "modified_by": "Administrator",
+ "module": "Eshipz Integration",
+ "name": "Eshipz",
+ "number_cards": [
+  {
+   "label": "Eshipz Booking Problems",
+   "number_card_name": "Eshipz Booking Problems"
+  },
+  {
+   "label": "Eshipz Failed Deliveries",
+   "number_card_name": "Eshipz Failed Deliveries"
+  },
+  {
+   "label": "Eshipz In Transit",
+   "number_card_name": "Eshipz In Transit"
+  },
+  {
+   "label": "Eshipz Delivered",
+   "number_card_name": "Eshipz Delivered"
+  }
+ ],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 30.0,
+ "shortcuts": [
+  {
+   "doc_view": "",
+   "label": "Shipments",
+   "link_to": "Shipment",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Shipment Report",
+   "link_to": "Eshipz Shipments",
+   "report_ref_doctype": "Shipment",
+   "type": "Report"
+  },
+  {
+   "doc_view": "",
+   "label": "Eshipz Settings",
+   "link_to": "Eshipz Settings",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "API Log",
+   "link_to": "Eshipz API Log",
+   "type": "DocType"
+  }
+ ],
+ "standard": 0,
+ "title": "Eshipz",
+ "type": "Workspace"
+}

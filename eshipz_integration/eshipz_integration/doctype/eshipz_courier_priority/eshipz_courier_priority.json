@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "creation": "2026-12-29 19:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "priority",
+  "courier_slug",
+  "service_type",
+  "payment_mode",
+  "column_break_1",
+  "min_weight",
+  "max_weight",
+  "vendor_id",
+  "disabled"
+ ],
+ "fields": [
+  {
+   "fieldname": "priority",
+   "fieldtype": "Int",
+   "label": "Priority",
+   "reqd": 1,
+   "default": "1",
+   "in_list_view": 1,
+   "columns": 1,
+   "description": "1 is tried first"
+  },
+  {
+   "fieldname": "courier_slug",
+   "fieldtype": "Data",
+   "label": "Courier",
+   "reqd": 1,
+   "in_list_view": 1,
+   "columns": 2,
+   "description": "Eshipz courier code, for example bluedart or delhivery"
+  },
+  {
+   "fieldname": "service_type",
+   "fieldtype": "Data",
+   "label": "Service",
+   "in_list_view": 1,
+   "columns": 2,
+   "description": "Leave empty for any service of this courier"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "label": "Payment",
+   "options": "Any\nPrepaid\nCOD",
+   "default": "Any",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "min_weight",
+   "fieldtype": "Float",
+   "label": "Min Weight (kg)",
+   "in_list_view": 1,
+   "columns": 1,
+   "non_negative": 1
+  },
+  {
+   "fieldname": "max_weight",
+   "fieldtype": "Float",
+   "label": "Max Weight (kg)",
+   "in_list_view": 1,
+   "columns": 1,
+   "non_negative": 1,
+   "description": "0 means no limit"
+  },
+  {
+   "fieldname": "vendor_id",
+   "fieldtype": "Data",
+   "label": "Eshipz Vendor ID",
+   "description": "Only if you have more than one account with this courier"
+  },
+  {
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled",
+   "default": "0",
+   "in_list_view": 1,
+   "columns": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-29 19:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Eshipz Integration",
+ "name": "Eshipz Courier Priority",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "row_format": "Dynamic",
+ "istable": 1,
+ "editable_grid": 1
+}
